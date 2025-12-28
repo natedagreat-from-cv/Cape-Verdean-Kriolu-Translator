@@ -1,3 +1,6 @@
 touch .gitignore
 node_modules/
 .env
+git init
+git add .
+git commit -m "Initial Kriolu translator"
